@@ -1,0 +1,57 @@
+@use "sass:map";
+$projectsFull: (
+    'komfybot': '../../images/projects/komfybot.png',
+    'komfykiwi': '../../images/projects/komfykiwi.png',
+);
+
+body{
+    &.projects{
+        .content{
+            &__inner{
+                justify-content: flex-start;
+                align-items: flex-start;
+                max-height: calc(100vh - 130px);
+                overflow-y: scroll;
+
+                .projects{
+                    display: flex;
+                    flex-flow: row wrap;
+                    gap: 10px;
+                    height: 100%;
+                    width: 100%;
+
+                    .entry{
+                        flex: 0 0 calc(50% - (10px / 2));
+                        padding: 20px;
+
+                        * {
+                            padding: 0;
+                        }
+                        
+                        .screenshot{
+                            background-position: center top;
+                            background-repeat: no-repeat;
+                            background-size: contain;
+                            height: 200px;
+                            width: 100%;
+
+                            @each $name, $file in $projectsFull {
+                                &.#{$name} {
+                                    background-image: url($file);
+                                }
+                            }
+                        }
+                        .details{
+                            padding: 10px 0;
+
+                            .name{
+                                display: block;
+                                padding-bottom: 10px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

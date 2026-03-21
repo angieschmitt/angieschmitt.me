@@ -1,0 +1,61 @@
+@use "sass:map";
+$portfolioThumbs: (
+    'act': '../../images/portfolio/thumb-act.png',
+    'ara': '../../images/portfolio/thumb-ara.png',
+    'conrad': '../../images/portfolio/thumb-conrad.jpg',
+    'gilbert': '../../images/portfolio/thumb-gilbert.jpg',
+    'mechanical': '../../images/portfolio/thumb-mechanical.jpg',
+    'penndutch': '../../images/portfolio/thumb-penndutch.png'
+);
+
+body{
+    &.portfolio{
+        .content{
+            &__inner{
+                justify-content: flex-start;
+                align-items: flex-start;
+                max-height: calc(100vh - 130px);
+                overflow-y: scroll;
+
+                .portfolio{
+                    display: flex;
+                    flex-flow: row wrap;
+                    gap: 10px;
+                    height: 100%;
+                    width: 100%;
+
+                    .entry{
+                        flex: 0 0 calc(50% - (10px / 2));
+                        padding: 20px;
+
+                        * {
+                            padding: 0;
+                        }
+                        
+                        .screenshot{
+                            background-position: center top;
+                            background-repeat: no-repeat;
+                            background-size: cover;
+                            height: 200px;
+                            width: 100%;
+
+                            @each $name, $file in $portfolioThumbs {
+                                &.#{$name} {
+                                    background-image: url($file);
+                                }
+                            }
+                        }
+                        .details{
+                            padding: 10px 0;
+
+                            .name{
+                                display: block;
+                                padding-bottom: 10px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

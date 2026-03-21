@@ -1,0 +1,37 @@
+{
+  "name": "angieschmitt.me",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/angieschmitt/angieschmitt.me.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/angieschmitt/angieschmitt.me/issues"
+  },
+  "homepage": "https://github.com/angieschmitt/angieschmitt.me#readme",
+  "devDependencies": {
+    "file-loader": "^6.2.0",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^4.10.0"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.4",
+    "mini-css-extract-plugin": "^2.10.1",
+    "path": "^0.12.7",
+    "sass": "^1.98.0",
+    "sass-loader": "^16.0.7",
+    "style-loader": "^4.0.0",
+    "url": "^0.11.4",
+    "url-loader": "^4.1.1"
+  }
+}

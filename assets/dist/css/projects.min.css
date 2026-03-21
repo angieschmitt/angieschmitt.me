@@ -1,0 +1,40 @@
+body.projects .content__inner {
+  justify-content: flex-start;
+  align-items: flex-start;
+  max-height: calc(100vh - 130px);
+  overflow-y: scroll;
+}
+body.projects .content__inner .projects {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 10px;
+  height: 100%;
+  width: 100%;
+}
+body.projects .content__inner .projects .entry {
+  flex: 0 0 calc(50% - 5px);
+  padding: 20px;
+}
+body.projects .content__inner .projects .entry * {
+  padding: 0;
+}
+body.projects .content__inner .projects .entry .screenshot {
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 200px;
+  width: 100%;
+}
+body.projects .content__inner .projects .entry .screenshot.komfybot {
+  background-image: url(../images/komfybot.png);
+}
+body.projects .content__inner .projects .entry .screenshot.komfykiwi {
+  background-image: url(../images/komfykiwi.png);
+}
+body.projects .content__inner .projects .entry .details {
+  padding: 10px 0;
+}
+body.projects .content__inner .projects .entry .details .name {
+  display: block;
+  padding-bottom: 10px;
+}
