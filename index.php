@@ -17,7 +17,7 @@
                         since High School, turned it into my career in my 20's,<br/>
                         and still loves to create silly things in my down time.<br/><br/>
                         Still learning, still experimenting, and still creating.<br/><br/>
-                        If you're interested in what I can do or create, <a href="mailto:angiejschmitt+portfolio@gmail.com">email me</a>
+                        If you're interested in what I can do or create, <a href="mailto:angiejschmitt+portfolio@gmail.com">email me</a>.
 
                     </div>
                 </div>

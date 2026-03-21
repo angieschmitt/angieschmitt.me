@@ -3,6 +3,6 @@
         <a href="portfolio">Portfolio</a>
     </li>
     <li>
-        <a href="projects">Projects</a>
+        <a href="projects">Personal Projects</a>
     </li>
 </ul>
